@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohammad Amin Bateni</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <style>
+      /* تنظیمات سفارشی */
+      .hero-section {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 120px 0;
+        min-height: 400px;
+        margin-top: 0;
+      }
+      
+      /* عکس پروفایل */
+      .profile-img {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 5px solid #fff;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        margin: 0 auto;
+        display: block;
+      }
+      
+      /* عکس هدر (لوگو) */
+      .navbar-brand img {
+        height: 60px;
+        width: auto;
+        object-fit: contain;
+      }
+      
+      /* کارت‌های پروژه */
+      .project-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        height: 100%;
+      }
+      
+      .project-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      }
+      
+      .project-card .card-title h2 {
+        font-size: 1.5rem;
+        margin-bottom: 0;
+      }
+      
+      /* بخش مهارت‌ها */
+      #skills {
+        background-color: #f8f9fa;
+        padding: 60px 0;
+        border-radius: 20px;
+        margin: 30px auto;
+      }
+      
+      /* بخش‌ها */
+      section {
+        padding: 60px 0;
+      }
+      
+      /* فرم تماس */
+      #contact {
+        background-color: #f8f9fa;
+        padding: 60px 0;
+        border-radius: 20px;
+        margin: 30px auto;
+      }
+    </style>
+  </head>
+  <body>
+    
+    <!-- ========== ناوبری ========== -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img
+            src="Screenshot 2026-07-18 131614.png"
+            alt="Logo"
+            class="navbar-brand-img"
+            style="height: 60px; width: auto;"
+          />
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">My Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ========== هدر (Hero) ========== -->
+    <header class="hero-section">
+      <div class="container text-center">
+        <h1 class="display-1 fw-bold">Mohammad Amin Bateni</h1>
+        <p class="lead fs-3">Junior Front-End Developer</p>
+        <a href="#about" class="btn btn-light btn-lg mt-3 px-5">
+          Learn More About Me
+        </a>
+      </div>
+    </header>
+
+    <!-- ========== درباره من ========== -->
+    <section id="about" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5">About Me</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <div class="card shadow-sm">
+              <img
+                src="WIN_20260718_18_26_28_Pro.jpg"
+                class="card-img-top profile-img"
+                alt="Mohammad Amin Bateni"
+                style="width: 200px; height: 200px; object-fit: cover; border-radius: 50%; margin: 20px auto;"
+              />
+              <div class="card-body text-center">
+                <p class="card-text fs-5">
+                  دانشجوی مهندسی کامپیوتر دانشگاه صنعتی اصفهان.<br />
+                  علاقه‌مند به فرانت‌اند و طراحی وب.<br />
+                  علاقه‌مند به رشته‌های ورزشی مختلف
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== مهارت‌ها ========== -->
+    <section id="skills">
+      <div class="container">
+        <h2 class="text-center mb-5">My Skills</h2>
+
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold">CSS</span>
+              <span class="text-primary">50%</span>
+            </div>
+            <div class="progress mt-1" style="height: 10px">
+              <div
+                class="progress-bar bg-primary progress-bar-striped progress-bar-animated"
+                style="width: 50%"
+              ></div>
+            </div>
+          </li>
+
+          <li class="list-group-item">
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold">HTML</span>
+              <span class="text-success">80%</span>
+            </div>
+            <div class="progress mt-1" style="height: 10px">
+              <div
+                class="progress-bar bg-success progress-bar-striped progress-bar-animated"
+                style="width: 80%"
+              ></div>
+            </div>
+          </li>
+
+          <li class="list-group-item">
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold">C++</span>
+              <span class="text-info">90%</span>
+            </div>
+            <div class="progress mt-1" style="height: 10px">
+              <div
+                class="progress-bar bg-info progress-bar-striped progress-bar-animated"
+                style="width: 90%"
+              ></div>
+            </div>
+          </li>
+
+          <li class="list-group-item">
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold">Python</span>
+              <span class="text-warning">60%</span>
+            </div>
+            <div class="progress mt-1" style="height: 10px">
+              <div
+                class="progress-bar bg-warning progress-bar-striped progress-bar-animated"
+                style="width: 60%"
+              ></div>
+            </div>
+          </li>
+
+          <li class="list-group-item">
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold">C</span>
+              <span class="text-danger">90%</span>
+            </div>
+            <div class="progress mt-1" style="height: 10px">
+              <div
+                class="progress-bar bg-danger progress-bar-striped progress-bar-animated"
+                style="width: 90%"
+              ></div>
+            </div>
+          </li>
+
+          <li class="list-group-item">
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold">English</span>
+              <span class="text-secondary">80%</span>
+            </div>
+            <div class="progress mt-1" style="height: 10px">
+              <div
+                class="progress-bar bg-secondary progress-bar-striped progress-bar-animated"
+                style="width: 80%"
+              ></div>
+            </div>
+          </li>
+
+          <li class="list-group-item">
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold">QT</span>
+              <span class="text-primary">50%</span>
+            </div>
+            <div class="progress mt-1" style="height: 10px">
+              <div
+                class="progress-bar bg-primary progress-bar-striped progress-bar-animated"
+                style="width: 50%"
+              ></div>
+            </div>
+          </li>
+
+          <li class="list-group-item">
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold">JavaScript</span>
+              <span class="text-success">30%</span>
+            </div>
+            <div class="progress mt-1" style="height: 10px">
+              <div
+                class="progress-bar bg-success progress-bar-striped progress-bar-animated"
+                style="width: 30%"
+              ></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== پروژه‌ها ========== -->
+    <section id="projects" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5">My Projects</h2>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card project-card shadow-sm h-100">
+              <div class="card-body text-center">
+                <h5 class="card-title">🎮 Super Mario</h5>
+                <p class="card-text">a game made by C language</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card project-card shadow-sm h-100">
+              <div class="card-body text-center">
+                <h5 class="card-title">🎯 Poffer Game</h5>
+                <p class="card-text">a game made by C++ using QT framework</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card project-card shadow-sm h-100">
+              <div class="card-body text-center">
+                <h5 class="card-title">🚗 Car Exhibit</h5>
+                <p class="card-text">a game made by C++ focusing on DS</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== تماس ========== -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="text-center mb-5">Contact Us</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <form action="post" class="bg-white p-4 rounded-4 shadow-sm">
+              <div class="mb-3">
+                <label for="name" class="form-label fw-bold">Name</label>
+                <input type="text" class="form-control" id="name" placeholder="Enter your name" />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label fw-bold">Email Address</label>
+                <input type="email" class="form-control" id="email" placeholder="Enter your email" />
+                <div id="emailHelp" class="form-text">
+                  We'll never share your email with anyone else.
+                </div>
+              </div>
+              <div class="text-center">
+                <input type="button" value="Send" class="btn btn-primary btn-lg px-5" />
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== فوتر ========== -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+      <div class="container">
+        <p class="mb-0">© ۱۴۰۵ - Mohammad Amin Bateni. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
